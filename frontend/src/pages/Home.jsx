@@ -60,7 +60,7 @@ function Home() {
             Browse by Category
           </span>
           <h1 className="text-2xl sm:text-3xl font-bold tracking-tight">
-            Harsh Stationary Catalog
+            Harsh Stationery Catalog
           </h1>
           <p className="text-sm sm:text-base text-slate-300">
             Pick a product category below to explore items, or use the search bar
@@ -118,7 +118,7 @@ function Home() {
             <p className="text-sm text-slate-500">
               {isOwner
                 ? 'Start by adding your first product or uploading an Excel sheet.'
-                : 'Check back soon once Harsh Stationary adds items to the catalog.'}
+                : 'Check back soon once Harsh Stationery adds items to the catalog.'}
             </p>
           </div>
           {isOwner && (

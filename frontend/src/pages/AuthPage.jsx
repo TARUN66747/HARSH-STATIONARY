@@ -127,7 +127,7 @@ function AuthPage() {
           <div className="mx-auto w-11 h-11 rounded-xl bg-amber-500 text-slate-900 flex items-center justify-center">
             <Store className="w-6 h-6" />
           </div>
-          <h1 className="text-xl font-bold tracking-tight">Harsh Stationary</h1>
+          <h1 className="text-xl font-bold tracking-tight">Harsh Stationery</h1>
           <p className="text-xs sm:text-sm text-slate-300">
             {mode === 'login'
               ? 'Sign in with your email or phone number'

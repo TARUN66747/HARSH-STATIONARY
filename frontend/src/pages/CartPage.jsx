@@ -169,7 +169,7 @@ function CartPage() {
 
   const buildWhatsAppUrl = () => {
     const lines = [
-      'Hello Harsh Stationary, I would like to inquire about these saved items:',
+      'Hello Harsh Stationery, I would like to inquire about these saved items:',
       '',
       ...items.map(
         (item, index) =>

@@ -31,7 +31,7 @@ function ProtectedRoute({ children, ownerOnly = false }) {
           <div>
             <h2 className="text-lg font-bold text-slate-900">Access Denied</h2>
             <p className="text-sm text-slate-600 mt-1">
-              This page is restricted to the Harsh Stationary shop owner.
+              This page is restricted to the Harsh Stationery shop owner.
             </p>
           </div>
           <Link

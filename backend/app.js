@@ -42,7 +42,7 @@ app.use(express.json())
 app.use(middleware.tokenExtractor)
 
 app.get('/api/health', (req, res) => {
-  res.json({ status: 'ok', message: 'Harsh Stationary API is running' })
+  res.json({ status: 'ok', message: 'Harsh Stationery API is running' })
 })
 
 app.use('/api/auth', authRouter)

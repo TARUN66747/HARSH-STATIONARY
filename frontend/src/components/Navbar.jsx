@@ -49,7 +49,7 @@ function Navbar() {
             </div>
             <div className="leading-tight">
               <span className="block text-base sm:text-lg font-bold tracking-tight">
-                Harsh Stationary
+                Harsh Stationery
               </span>
               <span className="hidden sm:block text-[11px] text-slate-300">
                 Catalog & Store

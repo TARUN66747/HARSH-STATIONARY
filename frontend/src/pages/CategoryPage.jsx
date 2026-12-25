@@ -145,7 +145,7 @@ function CategoryPage() {
             Enter a product name or type
           </h2>
           <p className="text-sm text-slate-500">
-            Use the search bar above to filter items across Harsh Stationary.
+            Use the search bar above to filter items across Harsh Stationery.
           </p>
         </div>
       )}
